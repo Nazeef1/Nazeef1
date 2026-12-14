@@ -2,7 +2,6 @@
 
 I build ML systems I can measure: LLM agents, retrieval pipelines, and the evaluation harnesses that keep them honest. I also do research on machine learning for genomics and health.
 
-- Currently contributing to open-source neuroinformatics ([Nipoppy](https://github.com/nipoppy/nipoppy))
 - Interested in reliable LLM systems, evaluation, and ML for science and healthcare
 - Based in Bengaluru, India
 
